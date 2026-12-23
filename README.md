@@ -1,11 +1,13 @@
 <h1 align="center">Hi 👋, I'm Topoika (Dave) Tampul</h1>
 <h3 align="center">Flutter & Node.js Engineer | Mobile & Full-Stack | Fintech & Payments (M-Pesa, Pesapal, Stripe) | Nairobi, Kenya · Open to remote roles</h3>
 
-- 🔭 I’m currently working on **[GoSkyHy](https://goskyhy.com)** (Flutter app, Next.js web and GraphQL backend) and the **Givva** Flutter mobile app
-
+- 🔭 I’m currently working on **[GoSkyHy](https://goskyhy.com)** (Flutter app, Next.js web and GraphQL backend · [Google Play](https://play.google.com/store/apps/details?id=com.goskyhy.mobile) · [App Store](https://apps.apple.com/app/id6760513368)) and the **Givva** Flutter mobile app
+  
 - 🌱 I’m currently learning **AWS (Developer Associate), system design and Elasticsearch**
 
 - 👯 I’m looking to collaborate on **[TheCatfish](https://thecatfishapp.com)**, a scam-reporting social platform (Flutter, Node.js, Next.js)
+
+- 👯 Apps I've shipped: **[MyChurch](https://mychurch.co.ke)** ([Google Play](https://play.google.com/store/apps/details?id=com.scarlet.church) · [App Store](https://apps.apple.com/ke/app/mychurch-ke/id6504603364)) and **[TheCatfish](https://thecatfishapp.com)** ([Google Play](https://play.google.com/store/apps/details?id=com.catfish.bitwise.catfish))
 
 - 🤝 I’m looking for a contribution with **open-source Flutter packages and Node.js / TypeScript tooling**
 
