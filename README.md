@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Topoika (Dave) Tampul</h1>
+<h1 align="center">Hi 👋, I'm Topoika Tampul</h1>
 <h3 align="center">Flutter & Node.js Engineer | Mobile & Full-Stack | Fintech & Payments (M-Pesa, Pesapal, Stripe) | Nairobi, Kenya · Open to remote roles</h3>
 
 - 🔭 I’m currently working on **[GoSkyHy](https://goskyhy.com)** (Flutter app, Next.js web and GraphQL backend · [Google Play](https://play.google.com/store/apps/details?id=com.goskyhy.mobile) · [App Store](https://apps.apple.com/app/id6760513368)) and the **Givva** Flutter mobile app
