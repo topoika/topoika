@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Topoika Tampul</h1>
-<h3 align="center">Flutter & Node.js Engineer | Mobile & Full-Stack | Fintech & Payments (M-Pesa, Pesapal, Stripe) | Nairobi, Kenya · Open to remote roles</h3>
+<h3 align="center">Flutter & Node.js Engineer | Mobile & Full-Stack | Fintech & Payments (PayPal, Stripe, Pesapal, M-Pesa) | Nairobi, Kenya · Open to remote roles</h3>
 
 - 🔭 I’m currently working on **[GoSkyHy](https://goskyhy.com)** (Flutter app, Next.js web and GraphQL backend · [Google Play](https://play.google.com/store/apps/details?id=com.goskyhy.mobile) · [App Store](https://apps.apple.com/app/id6760513368)) and the **Givva** Flutter mobile app
   
@@ -7,11 +7,13 @@
 
 - 👯 I’m looking to collaborate on **[TheCatfish](https://thecatfishapp.com)**, a scam-reporting social platform (Flutter, Node.js, Next.js)
 
-- 👯 Apps I've shipped: **[MyChurch](https://mychurch.co.ke)** ([Google Play](https://play.google.com/store/apps/details?id=com.scarlet.church) · [App Store](https://apps.apple.com/ke/app/mychurch-ke/id6504603364)) and **[TheCatfish](https://thecatfishapp.com)** ([Google Play](https://play.google.com/store/apps/details?id=com.catfish.bitwise.catfish))
+- 🚀 Apps I've shipped: **[MyChurch](https://mychurch.co.ke)** ([Google Play](https://play.google.com/store/apps/details?id=com.scarlet.church) · [App Store](https://apps.apple.com/ke/app/mychurch-ke/id6504603364)) and **[TheCatfish](https://thecatfishapp.com)** ([Google Play](https://play.google.com/store/apps/details?id=com.catfish.bitwise.catfish))
 
 - 🤝 I’m looking for a contribution with **open-source Flutter packages and Node.js / TypeScript tooling**
 
-- 💬 Ask me about **Flutter, Dart, BLoC, Node.js, TypeScript, GraphQL and M-Pesa / Pesapal integrations**
+- 💬 Ask me about **Flutter, Dart, BLoC, Node.js, TypeScript, GraphQL and payment gateway integrations (PayPal, Stripe, Pesapal, M-Pesa)**
+
+- 🏆 **Top Rated on Upwork** · Level 2 Seller on Fiverr · 5.0 rating across 24+ client reviews ([Upwork](https://www.upwork.com/freelancers/~01b65fae6b6dedb405) · [Fiverr](https://www.fiverr.com/s/EgWpGqY))
 
 - 📫 How to reach me **topoikatampul@gmail.com** · [Portfolio](https://david-topoika.com) · [LinkedIn](https://www.linkedin.com/in/topoika-tampul)
 
